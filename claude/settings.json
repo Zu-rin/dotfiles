@@ -1,5 +1,6 @@
 {
   "model": "opus[1m]",
+  "cleanupPeriodDays": 365,
   "hooks": {
     "PostCompact": [
       {
@@ -39,5 +40,8 @@
   "tui": "fullscreen",
   "theme": "dark",
   "autoCompactEnabled": true,
-  "idleCompaction": false
+  "idleCompaction": false,
+  "enabledPlugins": {
+    "gopls-lsp@claude-plugins-official": true
+  }
 }
